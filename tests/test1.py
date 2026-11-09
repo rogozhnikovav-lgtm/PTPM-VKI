@@ -21,3 +21,4 @@ class TestOld(unittest.TestCase):
         for x,y in result:
             self.assertTrue(0<=x<=100)
             self.assertTrue(0<=y<=100)
+
