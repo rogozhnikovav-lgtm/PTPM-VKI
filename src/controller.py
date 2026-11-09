@@ -1,8 +1,8 @@
 import logging
-from TriangleValid import TriangleCalculator
-from Database import TriangleDatabase
-from user_io import UserInterface
-from notifier import ExternalNotifier
+from src.TriangleValid import TriangleCalculator
+from src.Database import TriangleDatabase
+from src.user_io import UserInterface
+from src.notifier import ExternalNotifier
 
 
 class Controller:

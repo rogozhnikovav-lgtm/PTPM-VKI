@@ -2,11 +2,11 @@ import logging
 import sys
 import os
 
-from TriangleValid import TriangleCalculator
-from Database import TriangleDatabase
-from user_io import ConsoleUserInterface
-from notifier import MockEmailNotifier
-from controller import Controller
+from src.TriangleValid import TriangleCalculator
+from src.Database import TriangleDatabase
+from src.user_io import ConsoleUserInterface
+from src.notifier import MockEmailNotifier
+from src.controller import Controller
 
 
 LOG_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs")

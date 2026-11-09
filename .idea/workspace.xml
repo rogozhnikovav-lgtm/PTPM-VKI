@@ -4,8 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7055dd7c-ebd5-40ce-a32a-93c444afbecb" name="Changes" comment="add classes commit">
-      <change beforePath="$PROJECT_DIR$/src/Database.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/Database.py" afterDir="false" />
+    <list default="true" id="7055dd7c-ebd5-40ce-a32a-93c444afbecb" name="Changes" comment="add classes commit1">
+      <change afterPath="$PROJECT_DIR$/.idea/PTPM-VKI.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/controller.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/controller.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test1.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test1.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -62,6 +68,10 @@
     "Python tests.Python tests for tests.test.TestParseSide.test_parse_side_non_numeric.executor": "Run",
     "Python tests.Python tests for tests.test.TestParseSide.test_parse_side_valid.executor": "Run",
     "Python tests.Python tests for tests.test.TestParseSide.test_parse_side_zero.executor": "Run",
+    "Python tests.Python tests for tests.test1.TestOld.test_not_triangle.executor": "Run",
+    "Python tests.Python tests for tests.test1.TestOld.test_vertices_valid_triangle.executor": "Run",
+    "Python tests.Python tests for tests.test1.TestParseSide.executor": "Run",
+    "Python tests.Python tests for tests.test1.TestParseSide.test_parse_side_valid.executor": "Run",
     "Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_basic_regular_small.executor": "Run",
     "Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_dangerous_package.executor": "Run",
     "Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_distance_too_high.executor": "Run",
@@ -83,10 +93,12 @@
     "Python.Database.executor": "Run",
     "Python.Delivery.executor": "Run",
     "Python.Main.executor": "Run",
+    "Python.TriangleValid.executor": "Run",
     "Python.lab1.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "Lab__3",
     "last_opened_file_path": "G:/4 kurs/PythonProject2/PTPM-VKI"
   }
@@ -100,8 +112,8 @@
       <recent name="G:\4 kurs\PythonProject2\PTPM-VKI" />
     </key>
   </component>
-  <component name="RunManager">
-    <configuration name="Python tests for tests.test_delivery.TestDeliveryDate.test_express_never_takes_zero_days" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python tests.Python tests for tests.test1.TestOld.test_not_triangle">
+    <configuration name="Python tests for tests.test1.TestOld.test_not_triangle" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="PTPM-VKI" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -112,11 +124,11 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.test_delivery.TestDeliveryDate.test_express_never_takes_zero_days&quot;" />
+      <option name="_new_target" value="&quot;tests.test1.TestOld.test_not_triangle&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests for tests.test_delivery.TestPriceCalculation.test_90kg" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+    <configuration name="Python tests for tests.test1.TestOld.test_vertices_valid_triangle" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="PTPM-VKI" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -127,11 +139,11 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.test_delivery.TestPriceCalculation.test_90kg&quot;" />
+      <option name="_new_target" value="&quot;tests.test1.TestOld.test_vertices_valid_triangle&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests for tests.test_delivery.TestPriceCalculation.test_express_increases_price" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+    <configuration name="Python tests for tests.test1.TestParseSide" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="PTPM-VKI" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -142,11 +154,11 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.test_delivery.TestPriceCalculation.test_express_increases_price&quot;" />
+      <option name="_new_target" value="&quot;tests.test1.TestParseSide&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests for tests.test_lab.TestDetermineTriangleType.test_des_num" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+    <configuration name="Python tests for tests.test1.TestParseSide.test_parse_side_valid" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="PTPM-VKI" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -157,7 +169,7 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.test_lab.TestDetermineTriangleType.test_des_num&quot;" />
+      <option name="_new_target" value="&quot;tests.test1.TestParseSide.test_parse_side_valid&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
@@ -178,11 +190,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python tests.Python tests for tests.test1.TestOld.test_not_triangle" />
+        <item itemvalue="Python tests.Python tests for tests.test1.TestOld.test_vertices_valid_triangle" />
+        <item itemvalue="Python tests.Python tests for tests.test1.TestParseSide.test_parse_side_valid" />
+        <item itemvalue="Python tests.Python tests for tests.test1.TestParseSide" />
         <item itemvalue="Python tests.Python tests for tests.test_lab.TestDetermineTriangleType.test_some1" />
-        <item itemvalue="Python tests.Python tests for tests.test_lab.TestDetermineTriangleType.test_des_num" />
-        <item itemvalue="Python tests.Python tests for tests.test_delivery.TestPriceCalculation.test_express_increases_price" />
-        <item itemvalue="Python tests.Python tests for tests.test_delivery.TestPriceCalculation.test_90kg" />
-        <item itemvalue="Python tests.Python tests for tests.test_delivery.TestDeliveryDate.test_express_never_takes_zero_days" />
       </list>
     </recent_temporary>
   </component>
@@ -281,7 +293,15 @@
       <option name="project" value="LOCAL" />
       <updated>1793604040598</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="add classes commit1">
+      <option name="closed" value="true" />
+      <created>1793604393066</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1793604393066</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -305,6 +325,7 @@
     <MESSAGE value="add otchetdss" />
     <MESSAGE value="initial commit" />
     <MESSAGE value="add classes commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="add classes commit" />
+    <MESSAGE value="add classes commit1" />
+    <option name="LAST_COMMIT_MESSAGE" value="add classes commit1" />
   </component>
 </project>
