@@ -137,7 +137,7 @@ class TestDatabaseCaching(IntegrationTestBase):
             notifier=mock_notifier,
         )
 
-        # ---------- 1. Первый раз вводим данные (должно произойти вычисление) ----------
+        #1. Первый раз вводим данные (должно произойти вычисление)
         mock_io.get_input.return_value = ("5", "5", "8")
         result1 = controller.run_once()
         self.assertIn("равнобедренный", result1)
@@ -147,10 +147,8 @@ class TestDatabaseCaching(IntegrationTestBase):
         self.assertIsNotNone(record)
         self.assertEqual(record[0], "равнобедренный")
 
-        # ---------- 2. Второй раз вводим ТЕ ЖЕ данные ----------
-        # Вместо подмены всего калькулятора на Mock, мы "ломаем" только метод
-        # определения типа. Если контроллер попытается его вызвать — тест упадёт
-        # с AssertionError, что наглядно докажет, что кэш не сработал.
+        #2. Второй раз вводим ТЕ ЖЕ данные
+
         original_determine = controller.calculator.determine_triangle_type
 
         def broken_determine(*args, **kwargs):
@@ -168,11 +166,11 @@ class TestDatabaseCaching(IntegrationTestBase):
         # Восстанавливаем метод (хороший тон)
         controller.calculator.determine_triangle_type = original_determine
 
-        # ---------- 3. Проверки ----------
+        #3. Проверки
         # Уведомления отправлялись дважды (за оба запуска)
         self.assertEqual(mock_notifier.send.call_count, 2)
 
-        # В БД ровно одна запись (INSERT OR REPLACE не плодит дубли)
+        # В БД ровно одна запись
         import sqlite3
         with closing(sqlite3.connect(self.db_path)) as conn:
             count = conn.execute("SELECT COUNT(*) FROM triangles").fetchone()[0]
