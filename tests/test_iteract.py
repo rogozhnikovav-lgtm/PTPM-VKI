@@ -123,11 +123,9 @@ class TestDatabaseCaching(IntegrationTestBase):
     #2/1
     def test_full_cycle_calculate_save_and_retrieve(self):
         """Сквозной интеграционный тест: от первого ввода до работы кэша."""
-        # Реальный калькулятор и реальная БД — это интеграция
         calculator = TriangleCalculator()
         db = TriangleDatabase(db_path=self.db_path)
 
-        # Заглушки внешних зависимостей
         mock_io = Mock(spec=UserInterface)
         mock_notifier = Mock(spec=ExternalNotifier)
         mock_notifier.send.return_value = True
@@ -140,38 +138,50 @@ class TestDatabaseCaching(IntegrationTestBase):
         )
 
         # ---------- 1. Первый раз вводим данные (должно произойти вычисление) ----------
-        # ВАЖНО: get_input() возвращает кортеж из трёх строк, а не три отдельных вызова
         mock_io.get_input.return_value = ("5", "5", "8")
         result1 = controller.run_once()
         self.assertIn("равнобедренный", result1)
 
-        # ---------- 2. Второй раз вводим ТЕ ЖЕ данные ----------
-        # Подменяем калькулятор на Mock, чтобы убедиться, что determine_triangle_type НЕ вызывается.
-        # (calculate_vertices при этом всё равно вызывается — он не кэшируется.)
-        controller.calculator = Mock(spec=TriangleCalculator)
-        controller.calculator.calculate_vertices.return_value = [
-            (0.0, 0.0), (5.0, 0.0), (2.5, 4.33)
-        ]
-
-        mock_io.get_input.return_value = ("5", "5", "8")
-        result2 = controller.run_once()
-
-        # Результат должен быть тот же
-        self.assertIn("равнобедренный", result2)
-
-        # Ключевая проверка: determine_triangle_type НЕ вызывался (сработал кэш из БД)
-        controller.calculator.determine_triangle_type.assert_not_called()
-        # А вершины пересчитываются всегда (кэшируется только тип)
-        controller.calculator.calculate_vertices.assert_called_once_with(5.0, 5.0, 8.0)
-
-        # Проверка, что уведомления отправлялись дважды (за оба запуска)
-        self.assertEqual(mock_notifier.send.call_count, 2)
-
-        # Проверка, что в БД ровно одна запись (INSERT OR REPLACE не плодит дубли)
+        # Проверяем, что запись действительно появилась в БД
         record = db.get_record(5.0, 5.0, 8.0)
         self.assertIsNotNone(record)
         self.assertEqual(record[0], "равнобедренный")
 
+        # ---------- 2. Второй раз вводим ТЕ ЖЕ данные ----------
+        # Вместо подмены всего калькулятора на Mock, мы "ломаем" только метод
+        # определения типа. Если контроллер попытается его вызвать — тест упадёт
+        # с AssertionError, что наглядно докажет, что кэш не сработал.
+        original_determine = controller.calculator.determine_triangle_type
+
+        def broken_determine(*args, **kwargs):
+            raise AssertionError("Кэш БД не сработал! Вызван determine_triangle_type для уже известных данных.")
+
+        controller.calculator.determine_triangle_type = broken_determine
+
+        mock_io.get_input.return_value = ("5", "5", "8")
+
+        # Если кэш работает, этот вызов НЕ должен упасть
+        result2 = controller.run_once()
+
+        self.assertIn("равнобедренный", result2)
+
+        # Восстанавливаем метод (хороший тон)
+        controller.calculator.determine_triangle_type = original_determine
+
+        # ---------- 3. Проверки ----------
+        # Уведомления отправлялись дважды (за оба запуска)
+        self.assertEqual(mock_notifier.send.call_count, 2)
+
+        # В БД ровно одна запись (INSERT OR REPLACE не плодит дубли)
+        import sqlite3
+        with closing(sqlite3.connect(self.db_path)) as conn:
+            count = conn.execute("SELECT COUNT(*) FROM triangles").fetchone()[0]
+        self.assertEqual(count, 1)
+
+        # Запись всё та же
+        record = db.get_record(5.0, 5.0, 8.0)
+        self.assertIsNotNone(record)
+        self.assertEqual(record[0], "равнобедренный")
 
 #test3
 

@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="7055dd7c-ebd5-40ce-a32a-93c444afbecb" name="Changes" comment="add 3 testes iter">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test1.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test1.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tests/test_iteract.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_iteract.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -85,8 +84,10 @@
     "Python tests.Python tests for tests.test_delivery.TestPriceCalculation.test_90kg.executor": "Run",
     "Python tests.Python tests for tests.test_delivery.TestPriceCalculation.test_express_increases_price.executor": "Run",
     "Python tests.Python tests for tests.test_iteract.IntegrationTestBase.executor": "Run",
+    "Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.TestFullCycleIntegration.executor": "Run",
     "Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.executor": "Run",
     "Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_controller_uses_cache_on_second_call.executor": "Run",
+    "Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_full_cycle_calculate_save_and_retrieve.executor": "Run",
     "Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_second_call_uses_cached_db_record.executor": "Run",
     "Python tests.Python tests for tests.test_iteract.TestFullHappyPath.executor": "Run",
     "Python tests.Python tests for tests.test_iteract.TestInvalidInputFlow.executor": "Run",
@@ -119,7 +120,7 @@
     </key>
   </component>
   <component name="RunManager" selected="Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_full_cycle_calculate_save_and_retrieve">
-    <configuration name="Python tests for tests.test1.TestOld.test_not_triangle" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+    <configuration name="Python tests for tests.test_iteract.TestDatabaseCaching.TestFullCycleIntegration" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="PTPM-VKI" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -130,37 +131,7 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.test1.TestOld.test_not_triangle&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
-    <configuration name="Python tests for tests.test1.TestOld.test_parse_side_valid" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
-      <module name="PTPM-VKI" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.test1.TestOld.test_parse_side_valid&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
-    <configuration name="Python tests for tests.test_iteract.TestDatabaseCaching.test_controller_uses_cache_on_second_call" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
-      <module name="PTPM-VKI" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.test_iteract.TestDatabaseCaching.test_controller_uses_cache_on_second_call&quot;" />
+      <option name="_new_target" value="&quot;tests.test_iteract.TestDatabaseCaching.TestFullCycleIntegration&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
@@ -194,13 +165,43 @@
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
+    <configuration name="Python tests for tests.test_iteract.TestInvalidInputFlow" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="PTPM-VKI" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.test_iteract.TestInvalidInputFlow&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests in test_iteract.py" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="PTPM-VKI" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/tests/test_iteract.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
         <item itemvalue="Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_full_cycle_calculate_save_and_retrieve" />
+        <item itemvalue="Python tests.Python tests for tests.test_iteract.TestInvalidInputFlow" />
+        <item itemvalue="Python tests.Python tests in test_iteract.py" />
+        <item itemvalue="Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.TestFullCycleIntegration" />
         <item itemvalue="Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_second_call_uses_cached_db_record" />
-        <item itemvalue="Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_controller_uses_cache_on_second_call" />
-        <item itemvalue="Python tests.Python tests for tests.test1.TestOld.test_not_triangle" />
-        <item itemvalue="Python tests.Python tests for tests.test1.TestOld.test_parse_side_valid" />
       </list>
     </recent_temporary>
   </component>
@@ -323,7 +324,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794208769932</updated>
     </task>
-    <option name="localTasksCounter" value="14" />
+    <task id="LOCAL-00014" summary="add 3 testes iter">
+      <option name="closed" value="true" />
+      <created>1796024132541</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1796024132541</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
