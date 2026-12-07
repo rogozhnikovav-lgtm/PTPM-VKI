@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7055dd7c-ebd5-40ce-a32a-93c444afbecb" name="Changes" comment="add 2.1 testes iter">
-      <change beforePath="$PROJECT_DIR$/tests/test_iteract.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_iteract.py" afterDir="false" />
-    </list>
+    <list default="true" id="7055dd7c-ebd5-40ce-a32a-93c444afbecb" name="Changes" comment="add 2.1 testes iter1" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -22,7 +20,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="Lab_2" />
+        <entry key="$PROJECT_DIR$" value="Lab_4" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -196,11 +194,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_full_cycle_calculate_save_and_retrieve" />
-        <item itemvalue="Python tests.Python tests for tests.test_iteract.TestInvalidInputFlow" />
         <item itemvalue="Python tests.Python tests in test_iteract.py" />
+        <item itemvalue="Python tests.Python tests for tests.test_iteract.TestInvalidInputFlow" />
         <item itemvalue="Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.TestFullCycleIntegration" />
         <item itemvalue="Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_second_call_uses_cached_db_record" />
+        <item itemvalue="Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_full_cycle_calculate_save_and_retrieve" />
       </list>
     </recent_temporary>
   </component>
@@ -339,7 +337,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796623408507</updated>
     </task>
-    <option name="localTasksCounter" value="16" />
+    <task id="LOCAL-00016" summary="add 2.1 testes iter1">
+      <option name="closed" value="true" />
+      <created>1796626279546</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1796626279546</updated>
+    </task>
+    <option name="localTasksCounter" value="17" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -367,6 +373,7 @@
     <MESSAGE value="add 3 testes" />
     <MESSAGE value="add 3 testes iter" />
     <MESSAGE value="add 2.1 testes iter" />
-    <option name="LAST_COMMIT_MESSAGE" value="add 2.1 testes iter" />
+    <MESSAGE value="add 2.1 testes iter1" />
+    <option name="LAST_COMMIT_MESSAGE" value="add 2.1 testes iter1" />
   </component>
 </project>
