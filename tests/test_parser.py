@@ -6,7 +6,7 @@ import unittest
 from src.database import DatabaseRepository
 from src.parser import ForumParser
 
-FIXTURE = pathlib.Path(__file__).parent / "fixtures" / "sample_page.html"
+FIXTURE = pathlib.Path(__file__).parent / "fixtures" / "page.html"
 
 
 class TestForumParser(unittest.TestCase):

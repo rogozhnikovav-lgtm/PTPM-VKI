@@ -1,5 +1,5 @@
 import sqlite3
-from typing import Optional
+from typing import Optional, List, Dict
 
 
 class DatabaseRepository:
@@ -48,13 +48,13 @@ class DatabaseRepository:
             raise ValueError(f"{field} превышает {max_len} символов (длина {len(value)})")
 
     @staticmethod
-    def _row_to_dict(row: Optional[sqlite3.Row]) -> Optional[dict]:
+    def _row_to_dict(row: Optional[sqlite3.Row]) -> Optional[Dict]:
         return dict(row) if row is not None else None
 
     # ------------------------------------------------------------------ #
     # CRUD
     # ------------------------------------------------------------------ #
-    def get_by_id(self, comment_id: int) -> Optional[dict]:
+    def get_by_id(self, comment_id: int) -> Optional[Dict]:
         """Возвращает запись по ID или None."""
         self._validate_int(comment_id, "comment_id")
         cur = self.conn.execute(
@@ -62,7 +62,7 @@ class DatabaseRepository:
         )
         return self._row_to_dict(cur.fetchone())
 
-    def get_by_name(self, username: str) -> list[dict]:
+    def get_by_name(self, username: str) -> List[Dict]:
         """Возвращает список записей пользователя username."""
         self._validate_str(username, "username", self.MAX_NAME_LEN)
         cur = self.conn.execute(

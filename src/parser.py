@@ -1,4 +1,4 @@
-from typing import Iterable, Optional
+from typing import Iterable, Optional, List, Dict
 from urllib.parse import urlparse, parse_qs
 
 import requests
@@ -78,14 +78,14 @@ class ForumParser:
 
         return None
 
-    def parse_html(self, html: str) -> list[dict]:
+    def parse_html(self, html: str) -> List[Dict]:
         """Парсит HTML-строку и возвращает список записей.
 
         Это отдельный метод (а не только внутри parse_page), чтобы тесты
         могли работать с фикстурой без сети.
         """
         soup = BeautifulSoup(html, "lxml")
-        results: list[dict] = []
+        results: List[Dict] = []
 
         for post in soup.select("div.post"):
             comment_id = self._extract_comment_id(post)
@@ -106,7 +106,7 @@ class ForumParser:
 
         return results
 
-    def parse_page(self, url: str) -> list[dict]:
+    def parse_page(self, url: str) -> List[Dict]:
         """Скачивает страницу и возвращает распарсенные записи."""
         html = self.fetch_html(url)
         return self.parse_html(html)
@@ -115,7 +115,7 @@ class ForumParser:
     # Сохранение в БД
     # ------------------------------------------------------------------ #
     def save_to_db(
-        self, parsed_data: Iterable[dict], repository: DatabaseRepository
+        self, parsed_data: Iterable[Dict], repository: DatabaseRepository
     ) -> int:
         """Сохраняет записи в БД через репозиторий.
 
