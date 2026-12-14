@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7055dd7c-ebd5-40ce-a32a-93c444afbecb" name="Changes" comment="add 2.1 testes iter1">
-      <change afterPath="$PROJECT_DIR$/src/Converter.py" afterDir="false" />
-    </list>
+    <list default="true" id="7055dd7c-ebd5-40ce-a32a-93c444afbecb" name="Changes" comment="commit 1" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -47,70 +45,70 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python tests.Python tests for src.Converter.TestConverter.executor": "Run",
-    "Python tests.Python tests for tests.test.TestDetermineTriangleType.test_equilateral.executor": "Run",
-    "Python tests.Python tests for tests.test.TestDetermineTriangleType.test_scalene.executor": "Run",
-    "Python tests.Python tests for tests.test.TestMainFunction.executor": "Run",
-    "Python tests.Python tests for tests.test.TestMainFunction.test_main_exit.executor": "Run",
-    "Python tests.Python tests for tests.test.TestMainFunction.test_main_invalid_data.executor": "Run",
-    "Python tests.Python tests for tests.test.TestMainFunction.test_main_not_triangle.executor": "Run",
-    "Python tests.Python tests for tests.test.TestMainFunction.test_main_scalene_triangle.executor": "Run",
-    "Python tests.Python tests for tests.test.TestParseSide.executor": "Run",
-    "Python tests.Python tests for tests.test.TestParseSide.test_parse_side_negative.executor": "Run",
-    "Python tests.Python tests for tests.test.TestParseSide.test_parse_side_non_numeric.executor": "Run",
-    "Python tests.Python tests for tests.test.TestParseSide.test_parse_side_valid.executor": "Run",
-    "Python tests.Python tests for tests.test.TestParseSide.test_parse_side_zero.executor": "Run",
-    "Python tests.Python tests for tests.test1.TestOld.executor": "Run",
-    "Python tests.Python tests for tests.test1.TestOld.test_not_triangle.executor": "Run",
-    "Python tests.Python tests for tests.test1.TestOld.test_parse_side_valid.executor": "Run",
-    "Python tests.Python tests for tests.test1.TestOld.test_vertices_valid_triangle.executor": "Run",
-    "Python tests.Python tests for tests.test1.TestParseSide.executor": "Run",
-    "Python tests.Python tests for tests.test1.TestParseSide.test_parse_side_valid.executor": "Run",
-    "Python tests.Python tests for tests.test1.TestParseSide.test_parse_side_zero.executor": "Run",
-    "Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_basic_regular_small.executor": "Run",
-    "Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_dangerous_package.executor": "Run",
-    "Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_distance_too_high.executor": "Run",
-    "Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_express_multiplier.executor": "Run",
-    "Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_express_shorter_date.executor": "Run",
-    "Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_fragile_package.executor": "Run",
-    "Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_invalid_package_type.executor": "Run",
-    "Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_weight_coefficient_12.executor": "Run",
-    "Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_weight_coefficient_15.executor": "Run",
-    "Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_weight_too_low.executor": "Run",
-    "Python tests.Python tests for tests.test_delivery.TestDeliveryDate.test_express_never_takes_zero_days.executor": "Run",
-    "Python tests.Python tests for tests.test_delivery.TestPriceCalculation.test_90kg.executor": "Run",
-    "Python tests.Python tests for tests.test_delivery.TestPriceCalculation.test_express_increases_price.executor": "Run",
-    "Python tests.Python tests for tests.test_iteract.IntegrationTestBase.executor": "Run",
-    "Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.TestFullCycleIntegration.executor": "Run",
-    "Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.executor": "Run",
-    "Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_controller_uses_cache_on_second_call.executor": "Run",
-    "Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_full_cycle_calculate_save_and_retrieve.executor": "Run",
-    "Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_second_call_uses_cached_db_record.executor": "Run",
-    "Python tests.Python tests for tests.test_iteract.TestFullHappyPath.executor": "Run",
-    "Python tests.Python tests for tests.test_iteract.TestInvalidInputFlow.executor": "Run",
-    "Python tests.Python tests for tests.test_lab.TestDetermineTriangleType.test_des_num.executor": "Run",
-    "Python tests.Python tests for tests.test_lab.TestDetermineTriangleType.test_some1.executor": "Run",
-    "Python tests.Python tests in test.py.executor": "Run",
-    "Python tests.Python tests in test_delivery.py.executor": "Run",
-    "Python tests.Python tests in test_iteract.py.executor": "Run",
-    "Python tests.Python tests in test_lab.py.executor": "Run",
-    "Python.Converter.executor": "Run",
-    "Python.Database.executor": "Run",
-    "Python.Delivery.executor": "Run",
-    "Python.Main.executor": "Run",
-    "Python.TriangleValid.executor": "Run",
-    "Python.lab1.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "Lab__4",
-    "last_opened_file_path": "G:/4 kurs/PythonProject2/PTPM-VKI"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python tests.Python tests for src.Converter.TestConverter.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test.TestDetermineTriangleType.test_equilateral.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test.TestDetermineTriangleType.test_scalene.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test.TestMainFunction.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test.TestMainFunction.test_main_exit.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test.TestMainFunction.test_main_invalid_data.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test.TestMainFunction.test_main_not_triangle.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test.TestMainFunction.test_main_scalene_triangle.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test.TestParseSide.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test.TestParseSide.test_parse_side_negative.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test.TestParseSide.test_parse_side_non_numeric.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test.TestParseSide.test_parse_side_valid.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test.TestParseSide.test_parse_side_zero.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test1.TestOld.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test1.TestOld.test_not_triangle.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test1.TestOld.test_parse_side_valid.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test1.TestOld.test_vertices_valid_triangle.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test1.TestParseSide.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test1.TestParseSide.test_parse_side_valid.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test1.TestParseSide.test_parse_side_zero.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_basic_regular_small.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_dangerous_package.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_distance_too_high.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_express_multiplier.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_express_shorter_date.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_fragile_package.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_invalid_package_type.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_weight_coefficient_12.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_weight_coefficient_15.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_delivery.TestCalculateDeliveryCost.test_weight_too_low.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_delivery.TestDeliveryDate.test_express_never_takes_zero_days.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_delivery.TestPriceCalculation.test_90kg.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_delivery.TestPriceCalculation.test_express_increases_price.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_iteract.IntegrationTestBase.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.TestFullCycleIntegration.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_controller_uses_cache_on_second_call.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_full_cycle_calculate_save_and_retrieve.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_second_call_uses_cached_db_record.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_iteract.TestFullHappyPath.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_iteract.TestInvalidInputFlow.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_lab.TestDetermineTriangleType.test_des_num.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.test_lab.TestDetermineTriangleType.test_some1.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_delivery.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_iteract.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_lab.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Converter.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Database.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Delivery.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.TriangleValid.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lab1.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Lab__4&quot;,
+    &quot;last_opened_file_path&quot;: &quot;G:/4 kurs/PythonProject2/PTPM-VKI&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="G:\4 kurs\PythonProject2\PTPM-VKI" />
@@ -120,7 +118,30 @@
       <recent name="G:\4 kurs\PythonProject2\PTPM-VKI" />
     </key>
   </component>
-  <component name="RunManager" selected="Python tests.Python tests for src.Converter.TestConverter">
+  <component name="RunManager" selected="Python.Converter">
+    <configuration name="Converter" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.13 (PTPM-VKI)" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/Converter.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="Python tests for src.Converter.TestConverter" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="PTPM-VKI" />
       <option name="ENV_FILES" value="" />
@@ -133,21 +154,6 @@
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
       <option name="_new_target" value="&quot;src.Converter.TestConverter&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
-    <configuration name="Python tests for tests.test_iteract.TestDatabaseCaching.TestFullCycleIntegration" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
-      <module name="PTPM-VKI" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.test_iteract.TestDatabaseCaching.TestFullCycleIntegration&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
@@ -198,11 +204,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.Converter" />
         <item itemvalue="Python tests.Python tests for src.Converter.TestConverter" />
         <item itemvalue="Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.test_full_cycle_calculate_save_and_retrieve" />
         <item itemvalue="Python tests.Python tests in test_iteract.py" />
         <item itemvalue="Python tests.Python tests for tests.test_iteract.TestInvalidInputFlow" />
-        <item itemvalue="Python tests.Python tests for tests.test_iteract.TestDatabaseCaching.TestFullCycleIntegration" />
       </list>
     </recent_temporary>
   </component>
@@ -357,7 +363,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796626396825</updated>
     </task>
-    <option name="localTasksCounter" value="18" />
+    <task id="LOCAL-00018" summary="commit 1">
+      <option name="closed" value="true" />
+      <created>1796628086123</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1796628086123</updated>
+    </task>
+    <option name="localTasksCounter" value="19" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -386,6 +400,7 @@
     <MESSAGE value="add 3 testes iter" />
     <MESSAGE value="add 2.1 testes iter" />
     <MESSAGE value="add 2.1 testes iter1" />
-    <option name="LAST_COMMIT_MESSAGE" value="add 2.1 testes iter1" />
+    <MESSAGE value="commit 1" />
+    <option name="LAST_COMMIT_MESSAGE" value="commit 1" />
   </component>
 </project>

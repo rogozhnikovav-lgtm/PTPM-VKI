@@ -9,7 +9,7 @@ class Converter:
         if x>0:
             return int(x)
         if x ==0.0:
-            return ValueError("х не может быть нулем")
+            raise ValueError("х не может быть нулем")
         if x >=-30.4:
             return int(x)-5
         if x<=-30.5:
@@ -59,6 +59,10 @@ class TestConverter(unittest.TestCase):
 
     def test_far_below(self):
         self.assertEqual(Converter.do(-1000.0),-2000)
+
+
+    def test_1(self):
+        self.assertEqual(Converter.do(160.0),1000)
 
 if __name__ == "__main__":
     unittest.main()
