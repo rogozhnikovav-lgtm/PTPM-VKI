@@ -61,7 +61,7 @@ class TestConverter(unittest.TestCase):
         self.assertEqual(Converter.do(-1000.0),-2000)
 
 
-    def test_1(self):
+    def test_1_am_am_am_am(self):
         self.assertEqual(Converter.do(160.0),1000)
 
 if __name__ == "__main__":
